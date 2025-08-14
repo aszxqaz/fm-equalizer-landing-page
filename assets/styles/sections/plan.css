@@ -1,0 +1,36 @@
+/* .plan-section {
+  --image-offset: 3.75rem;
+
+  --height-total: clamp(30.625rem, 26.45rem + 17.812vw, 35rem);
+  --padding-top: calc(0.2245 * var(--height-total));
+  --image-offset: calc(0.12245 * var(--height-total));
+}
+
+.plan-section__background {
+  position: relative;
+
+  height: var(--height-total);
+  padding-block-start: var(--padding-top);
+
+  background-image: url("../../images/bg-pattern-2.svg");
+  background-repeat: no-repeat;
+  background-position: center top var(--padding-top);
+  background-clip: content-box;
+  background-size: clamp(19.5rem, 17.6rem + 8.1425vw, 21.5rem) auto;
+}
+
+.plan-section__container {
+  @media screen and (max-width: calc(48em - 1px)) {
+    --padding-inline: 0;
+  }
+} */
+
+/* .plan-section__image {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  height: calc(100% - var(--image-offset));
+  width: auto;
+}
+ */

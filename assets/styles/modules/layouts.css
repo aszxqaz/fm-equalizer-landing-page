@@ -1,0 +1,11 @@
+.container {
+  --max-width: 70rem;
+  --padding-inline: clamp(1.25rem, -0.18rem + 6.107vw, 2.75rem);
+
+  margin-inline: auto;
+  max-width: min(100% - 2 * var(--padding-inline), var(--max-width));
+
+  @media screen and (min-width: 48em) {
+    --padding-inline: clamp(2.75rem, -5.54rem + 17.262vw, 10rem);
+  }
+}

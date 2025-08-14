@@ -1,0 +1,30 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45em;
+  padding: 0.9em 1.8em;
+  background-color: var(--button-bg-color);
+  color: var(--button-color);
+  border-radius: 0.75rem;
+  transition: var(--color-transition), var(--bg-color-transition);
+
+  &:hover {
+    background-color: var(--button-hover-bg-color);
+    color: var(--button-hover-color);
+  }
+
+  svg {
+    fill: currentColor;
+  }
+}
+
+.button--light {
+  background-color: var(--button-light-bg-color);
+  color: var(--button-light-color);
+
+  &:hover {
+    background-color: var(--button-light-hover-bg-color);
+    color: var(--button-light-hover-color);
+  }
+}

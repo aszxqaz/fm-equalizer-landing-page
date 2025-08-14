@@ -1,0 +1,29 @@
+.pricing__container {
+  --padding: clamp(3rem, 2.4286rem + 1.19vw, 3.5rem);
+  padding-block: var(--padding);
+
+  @media screen and (min-width: 48em) {
+    --padding-inline: var(--padding);
+  }
+}
+
+.pricing__heading {
+  margin-block-end: 1.5rem;
+}
+
+.pricing__text {
+  margin-block-end: 2.5rem;
+}
+
+.pricing__price {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+
+  margin-block-end: 3rem;
+}
+
+.pricing__btn-group {
+  display: grid;
+  gap: 1rem;
+}

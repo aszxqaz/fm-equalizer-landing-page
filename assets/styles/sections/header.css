@@ -1,0 +1,27 @@
+.header {
+  --padding-top: 4rem;
+
+  padding-block: var(--padding-top) 4rem;
+}
+
+.header__logo {
+  width: 9rem;
+}
+
+.header__row {
+  position: relative;
+  isolation: isolate;
+}
+
+.header__decoration {
+  display: none;
+
+  @media screen and (min-width: 48em) {
+    --translate-x: clamp(-6.3125rem, 7.44vw - 9.9rem, -3.1875rem);
+
+    display: block;
+    top: calc(var(--padding-top) * -1);
+    left: 0;
+    transform: translate(calc(-50% - var(--translate-x)), -50%);
+  }
+}
